@@ -7,7 +7,7 @@
   "license": "0BSD",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/meddleware-org/content-hub-client.git"
+    "url": "git+https://github.com/meddleware-hq/content-hub-client.git"
   },
   "keywords": [
     "content-hub",

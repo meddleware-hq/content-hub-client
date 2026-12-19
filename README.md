@@ -1,6 +1,6 @@
 # @meddleware/content-hub-client
 
-The client-side contract of the content hub ([content-hub-service](https://github.com/meddleware-org/content-hub-service)):
+The client-side contract of the content hub ([content-hub-service](https://github.com/meddleware-hq/content-hub-service)):
 
 - **routes** — every route of the admin (`/api/v1`) and public (`/public/v1`) surfaces, the prefixes and the CSRF
   header state-changing admin requests carry;
