@@ -1,10 +1,10 @@
 # Changelog
 
-## Unreleased
+## [0.0.5] - 2026-12-20
+
+### Changed
 
 - `fillIntent` refuses a `target_base` that contains a user name or password (the message names the rule, not the value), as the server does now; tests cover both.
-
-## [Unreleased]
 
 ### Added
 
